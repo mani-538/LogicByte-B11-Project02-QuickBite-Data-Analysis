@@ -1,0 +1,30 @@
+=== 1_row_count_check ===
+ base_orders  joined_orders
+       14673          14673
+
+=== 2_cancel_by_city ===
+restaurant_city  total_orders  cancelled_orders  cancel_rate_pct
+        Chennai          1337               126             9.42
+          Delhi          3126               266             8.51
+      Hyderabad          2030               172             8.47
+         Mumbai          3156               264             8.37
+      Bengaluru          3374               277             8.21
+           Pune          1650               132             8.00
+
+=== 3_repeat_customers ===
+ customers_with_repeat_delivered_orders
+                                   2378
+
+=== 4_top_restaurants ===
+restaurant_id restaurant_name      city  total_orders  net_revenue  avg_rating
+         R104 Express Tandoor     Delhi           105      96090.0        4.11
+         R138    Grill Masala Hyderabad           100      89238.0        4.43
+         R108    Corner Tadka     Delhi            94      84985.0        4.17
+         R133    Spice Corner Hyderabad            90      83328.0        4.29
+         R066     Spice Spice    Mumbai            92      83159.0        4.00
+         R122     Wok Kitchen Hyderabad            79      81129.0        4.24
+         R176      Spice Bowl   Chennai            82      80961.0        4.26
+         R177     Curry Bites   Chennai            87      80018.0        4.22
+         R119    Masala Tadka     Delhi            90      79697.0        4.22
+         R146      Bowl Bites      Pune            81      79134.0        4.46
+
